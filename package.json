@@ -1,0 +1,28 @@
+{
+  "name": "@fedegklika/react-hooks",
+  "version": "0.1.0",
+  "description": "Battle-tested React hooks with zero dependencies",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.4.0",
+    "tsup": "^8.0.0",
+    "vitest": "^1.4.0",
+    "@testing-library/react": "^14.0.0"
+  },
+  "keywords": ["react", "hooks", "typescript", "utilities"],
+  "license": "MIT",
+  "author": "Federico Klikaylo"
+}
