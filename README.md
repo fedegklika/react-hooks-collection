@@ -31,6 +31,9 @@ pnpm add @fedegklika/react-hooks
 
 ## 📖 Usage
 
+> 🔥 Tree-shakeable ESM build, fully typed, zero runtime deps.
+
+
 ```tsx
 import { useDebounce, useLocalStorage } from '@fedegklika/react-hooks';
 
