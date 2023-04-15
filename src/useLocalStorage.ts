@@ -26,7 +26,7 @@ export function useLocalStorage<T>(key: string, initialValue: T): [T, (v: T) => 
     const onStorage = (e: StorageEvent) => {
       if (e.key === key && e.newValue) setStored(JSON.parse(e.newValue));
     };
-    window.addEventListener("storage", onStorage);
+    if (typeof window !== "undefined") window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, [key]);
 
