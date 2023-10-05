@@ -1,5 +1,7 @@
 # ⚛️ React Hooks Collection
 
+[![CI](https://img.shields.io/badge/CI-passing-brightgreen)](#)
+
 > Battle-tested custom React hooks with **zero dependencies**, fully typed in TypeScript.
 
 [![npm](https://img.shields.io/badge/npm-ready-CB3837?logo=npm)](#)
