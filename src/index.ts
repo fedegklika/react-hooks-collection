@@ -6,3 +6,4 @@ export * from "./usePrevious";
 export * from "./useToggle";
 export * from "./useCopyToClipboard";
 export * from "./useInterval";
+export * from "./useTimeout";
