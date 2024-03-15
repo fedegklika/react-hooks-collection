@@ -48,6 +48,10 @@ function SearchBox() {
 
 ## 🧪 Testing
 
+All hooks have unit tests. Coverage target: 90%+.
+
+
+
 All hooks tested with Vitest + React Testing Library. Run:
 
 ```bash
