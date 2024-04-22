@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 
 export function useMediaQuery(query: string): boolean {
   const [matches, setMatches] = useState<boolean>(() => {
@@ -7,7 +7,7 @@ export function useMediaQuery(query: string): boolean {
   });
 
   useEffect(() => {
-    const mql = window.matchMedia(query);
+    const mql = useMemo(() => window.matchMedia(query), [query]);
     const listener = (e: MediaQueryListEvent) => setMatches(e.matches);
     mql.addEventListener("change", listener);
     return () => mql.removeEventListener("change", listener);
