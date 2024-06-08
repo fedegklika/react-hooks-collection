@@ -7,3 +7,4 @@ export * from "./useToggle";
 export * from "./useCopyToClipboard";
 export * from "./useInterval";
 export * from "./useTimeout";
+export * from "./useHover";
