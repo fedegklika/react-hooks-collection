@@ -8,3 +8,4 @@ export * from "./useCopyToClipboard";
 export * from "./useInterval";
 export * from "./useTimeout";
 export * from "./useHover";
+export * from "./useWindowSize";
