@@ -12,7 +12,7 @@ export function useWindowSize(): WindowSize {
   });
 
   useEffect(() => {
-    const onResize = () => setSize({ width: window.innerWidth, height: window.innerHeight });
+    let raf = 0; const onResize = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => setSize({ width: window.innerWidth, height: window.innerHeight }); });
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
