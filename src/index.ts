@@ -9,3 +9,4 @@ export * from "./useInterval";
 export * from "./useTimeout";
 export * from "./useHover";
 export * from "./useWindowSize";
+export * from "./useScript";
