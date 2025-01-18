@@ -11,3 +11,4 @@ export * from "./useScript";
 export * from "./useTimeout";
 export * from "./useToggle";
 export * from "./useWindowSize";
+export * from "./useDarkMode";
