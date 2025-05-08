@@ -61,3 +61,7 @@ npm test
 ## 📄 License
 
 MIT © Federico Klikaylo
+
+## 🙌 Contributions
+
+PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
