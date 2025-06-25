@@ -13,3 +13,4 @@ export * from "./useToggle";
 export * from "./useWindowSize";
 export * from "./useDarkMode";
 export * from "./useKeyPress";
+export * from "./useEventListener";
