@@ -7,3 +7,6 @@ coverage/
 .env.local
 .vscode/
 .idea/
+
+# test artifacts
+**/.vitest-cache/
