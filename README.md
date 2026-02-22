@@ -2,7 +2,7 @@
 
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen)](#)
 
-> Battle-tested custom React hooks with **zero dependencies**, fully typed in TypeScript.
+> Battle-tested, typed and SSR-safe React hooks with **zero dependencies**, fully typed in TypeScript.
 
 [![npm](https://img.shields.io/badge/npm-ready-CB3837?logo=npm)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](#)
