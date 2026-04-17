@@ -15,3 +15,4 @@ export * from "./useDarkMode";
 export * from "./useKeyPress";
 export * from "./useEventListener";
 export * from "./useClickAway";
+export const VERSION = "0.2.0";
